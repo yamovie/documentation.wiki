@@ -2,6 +2,9 @@
 
 - [Summary](#summary)
 - [Features](#features)
+  - [Logos](#logos)
+  - [Color Palette](#color-palette)
+  - [Site Wire-frames](#wireframes)
 
 ## Summary
 
@@ -11,4 +14,25 @@ Incorporate images (or links to images) of any sketches / diagramming that the t
 
 ## Features
 
+### Logos
+
+Full logo:
+[[Insert here]]
+
+Icon logo:
+[[Insert here]]
+
+### Color Palette
+
+[[images/color-palette.png]]
+
+### Site Wire-frames
+
+#### Individual movie card
+
+[[images/card-wireframe.png]]
+
+#### Browse page
+
+[[images/browse-wireframe.png]]
 
