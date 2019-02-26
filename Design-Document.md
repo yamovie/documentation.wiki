@@ -17,10 +17,10 @@ Incorporate images (or links to images) of any sketches / diagramming that the t
 ### Logos
 
 Full logo:
-![Full Logo](https://github.com/yamovie/documentation/blob/master/images/full-logo.svg)
+![Full Logo](https://github.com/yamovie/documentation/blob/master/images/full-logo-v1.jpg)
 
 Icon logo:
-![Icon Logo](https://github.com/yamovie/documentation/blob/master/images/icon-logo.svg)
+![Icon Logo](https://github.com/yamovie/documentation/blob/master/images/icon-logo.jpg)
 
 ### Color Palette
 
