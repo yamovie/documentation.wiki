@@ -24,7 +24,7 @@ Icon logo:
 
 ### Color Palette
 
-[[images/color-palette.png]]
+[[images/color-palette.png.jpg]]
 
 ### Site Wire-frames
 
