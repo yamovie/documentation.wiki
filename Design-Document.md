@@ -17,22 +17,22 @@ Incorporate images (or links to images) of any sketches / diagramming that the t
 ### Logos
 
 Full logo:
-[[Insert here]]
+![Full Logo](https://github.com/yamovie/documentation/blob/master/images/full-logo.svg)
 
 Icon logo:
-[[Insert here]]
+![Icon Logo](https://github.com/yamovie/documentation/blob/master/images/icon-logo.svg)
 
 ### Color Palette
 
-[[images/color-palette.png.jpg]]
+![Color Palette](https://github.com/yamovie/documentation/blob/master/images/color-palette.jpg)
 
 ### Site Wire-frames
 
 #### Individual movie card
 
-[[images/card-wireframe.png]]
+![Card Wireframe](https://github.com/yamovie/documentation/blob/master/images/card-wireframe.jpg)
 
 #### Browse page
 
-[[images/browse-wireframe.png]]
+![Browse Wireframe](https://github.com/yamovie/documentation/blob/master/images/browse-wireframe.jpg)
 
