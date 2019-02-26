@@ -34,5 +34,5 @@ Icon logo:
 
 #### Browse page
 
-![Browse Wireframe](https://github.com/yamovie/documentation/blob/master/images/browse-wireframe.jpg)
+![Browse Wireframe](https://github.com/yamovie/documentation/blob/master/images/browse-wireframe.png)
 
