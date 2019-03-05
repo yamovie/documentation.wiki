@@ -1,8 +1,14 @@
-# Sprint 0 (2/22/19)
+# Sprint Progress
 
-## Friday
+- [Sprint 0](#sprint-0-22219)
+- [Sprint 1](#sprint-1)
+- [Sprint 2](#sprint-2)
 
-### Todo:
+## Sprint 0 (2/22/19)
+
+### Friday
+
+#### Todo:
 
 - [x] Define specific users
 - [x] Develop mission statement
