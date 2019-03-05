@@ -16,11 +16,18 @@ Incorporate images (or links to images) of any sketches / diagramming that the t
 
 ### Logos
 
-Full logo:
-![Full Logo](https://github.com/yamovie/documentation/blob/master/images/full-logo-v1.jpg)
+Full logo v3: <br>
+<img src="https://github.com/yamovie/documentation/blob/master/images/logo-v3.png" alt="Full Logo" width="600"/>
 
-Icon logo:
-![Icon Logo](https://github.com/yamovie/documentation/blob/master/images/icon-logo.jpg)
+Full logo v1: <br>
+<img src="https://github.com/yamovie/documentation/blob/master/images/full-logo-v1.jpg" alt="Full Logo First Draft" width="400"/>
+
+Icon logo: <br>
+<img src="https://github.com/yamovie/documentation/blob/master/images/icon-logo.jpg" alt="Icon Logo" width="450"/>
+
+Logo components: <br>
+<img src="https://github.com/yamovie/documentation/blob/master/images/popcornicon.png" alt="Popcorn Icon" width="300"/>
+<img src="https://github.com/yamovie/documentation/blob/master/images/popcornKernal.png" alt="Kernal Icon" width="300"/>
 
 ### Color Palette
 
