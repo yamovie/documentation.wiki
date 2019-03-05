@@ -4,6 +4,7 @@
 - [Features](#features)
   - [Logos](#logos)
   - [Color Palette](#color-palette)
+  - [Font Family](#font-family)
   - [Site Wire-frames](#site-wire-frames)
 
 ## Summary
@@ -34,6 +35,12 @@ Logo components: <br>
 ### Color Palette
 
 ![Color Palette](https://github.com/yamovie/documentation/blob/master/images/color-palette.jpg)
+
+***
+
+### Font Family
+
+Roboto [add image]
 
 ***
 
