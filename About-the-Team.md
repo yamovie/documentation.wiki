@@ -10,6 +10,7 @@
 ## Ivy Lim
 
 [insert image]
+<img src="" alt="Ivy Lim" width="400"/>
 
 **Product Owner**
 
@@ -20,6 +21,7 @@ Strengths:
 ## Hans Hanken
 
 [insert image]
+<img src="" alt="Hans Hanken" width="400"/>
 
 Strengths:
 - Front-end (CSS)
@@ -27,6 +29,7 @@ Strengths:
 ## William Dale
 
 [insert image]
+<img src="" alt="William Dale" width="400"/>
 
 Strengths:
 - People
@@ -35,6 +38,7 @@ Strengths:
 ## Glen Paul Florendo
 
 [insert image]
+<img src="" alt="Glen Paul Florendo" width="400"/>
 
 Strengths:
 - Back-end (especially databases)
@@ -44,6 +48,7 @@ Strengths:
 ## Sam Saks-Fithian
 
 [insert image]
+<img src="" alt="Sam Saks-Fithian" width="400"/>
 
 Strengths:
 - Formatting / consistency / standards
@@ -52,6 +57,7 @@ Strengths:
 ## Kevin Baktiar
 
 [insert image]
+<img src="" alt="Kevin Baktiar" width="400"/>
 
 Strengths: 
 - Design
