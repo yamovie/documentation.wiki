@@ -29,9 +29,13 @@ Logo components: <br>
 <img src="https://github.com/yamovie/documentation/blob/master/images/popcornicon.png" alt="Popcorn Icon" width="300"/>
 <img src="https://github.com/yamovie/documentation/blob/master/images/popcornKernal.png" alt="Kernal Icon" width="300"/>
 
+***
+
 ### Color Palette
 
 ![Color Palette](https://github.com/yamovie/documentation/blob/master/images/color-palette.jpg)
+
+***
 
 ### Site Wire-frames
 
