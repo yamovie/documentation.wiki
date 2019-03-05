@@ -4,7 +4,7 @@
 - [Features](#features)
   - [Logos](#logos)
   - [Color Palette](#color-palette)
-  - [Site Wire-frames](#wireframes)
+  - [Site Wire-frames](#site-wire-frames)
 
 ## Summary
 
