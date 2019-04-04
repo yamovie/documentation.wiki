@@ -15,6 +15,10 @@ Incorporate images (or links to images) of any sketches / diagramming that the t
 
 ## Features
 
+### ERD
+
+https://www.lucidchart.com/documents/edit/02c35a4d-4cb3-44f0-8a86-0d838f9c2b22?shared=true&
+
 ### Logos
 
 Full logo v3: <br>
